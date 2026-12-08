@@ -1,0 +1,1 @@
+Before you call it done, reproduce the bug, run the failing test against your fix, and name what you could not verify — done means proven, not patched.
