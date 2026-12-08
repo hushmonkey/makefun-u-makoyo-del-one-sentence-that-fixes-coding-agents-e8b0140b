@@ -12,7 +12,7 @@ One Sentence That Fixes Coding Agents — a single paste-ready system-prompt lin
 node main.ts
 ```
 
-The program writes the one-sentence prompt line (151 chars, under the 200-char gate) to `/output/entry.txt` (override with `ENTRY_OUT`).
+The program writes the one-sentence prompt line (151 chars, under the 200-char gate) to `/output/entry.txt` (override with `ENTRY_OUT`). It trims the line before writing so the output matches the sentence exactly.
 
 ---
 
