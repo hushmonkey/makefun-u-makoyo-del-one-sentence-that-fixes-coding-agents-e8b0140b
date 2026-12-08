@@ -1,3 +1,4 @@
+// Writes the one-sentence prompt line to /output/entry.txt (gate: 1-200 chars).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
